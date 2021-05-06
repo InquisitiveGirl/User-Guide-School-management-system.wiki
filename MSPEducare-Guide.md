@@ -33,5 +33,12 @@ This system automatically records each user activities. This way recording users
 7.	Less paper work
 8.	Centralizes student and staff details.
 9.	Easy to access, user friendly with SMS integration
-
+## System Login
+The user logins with correct user name, schoolid and password, he / she is then directed to the account home page. There are four types of users. The administrator, teacher, parents and staffs
+s.no|user login
+---|---|
+1|Admin
+2|Teacher
+3|Parent
+4|Staff
 
