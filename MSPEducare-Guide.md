@@ -1,4 +1,4 @@
-Welcome to the User-Guide-School-management-system wiki!
+![MSPEducare](https://github.com/InquisitiveGirl/User-Guide-School-management-system/blob/main/school%20%20erp%20presentation.png)Welcome to the User-Guide-School-management-system wiki!
 # Introduction
 MSP Groups the company which deals in website development and maintenance, custom software development, internet promotions and digital marketing.
 The company implemented online school management system “MSP Educare”. This system is web based, accessed viaweb browser just by typing the URL https://mspeducare.com/demoschool/login
@@ -41,4 +41,6 @@ s.no|user login
 2|Teacher
 3|Parent
 4|Staff
+
+[deepika@mspgroups.com](mailto:deepika@mspgroups.com)
 
